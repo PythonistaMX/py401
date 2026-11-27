@@ -136,7 +136,7 @@ Los CSV provienen de [`mwaskom/seaborn-data`](https://github.com/mwaskom/seaborn
 
 ## 🛠️ Instalación y Uso
 
-¡Olvídate de configurar entornos locales! Este repositorio está configurado para **GitHub Codespaces**.
+¡Olvídate de configurar entornos locales complejos! Este repositorio está configurado para **GitHub Codespaces** y para [contenedores de desarrollo](https://containers.dev/) de *Visual Studio Code*. No se usa una máquina virtual.
 
 1. Haz clic en el botón **"Code"** (verde) arriba a la derecha.
 2. Ve a la pestaña **"Codespaces"**.
@@ -145,13 +145,15 @@ Los CSV provienen de [`mwaskom/seaborn-data`](https://github.com/mwaskom/seaborn
 El entorno se iniciará automáticamente con:
 * *Python* 3.12
 * Extensiones de *Python* y *Jupyter* para VS Code
-* Todas las librerías del curso instaladas según las versiones mínimas de `requirements.txt`: *NumPy*, *pandas*, *Matplotlib*, *Seaborn*, *SciPy* y *statsmodels*.
+* Todas las bibliotecas del curso instaladas según las versiones fijadas en `requirements.txt`: *NumPy*, *pandas*, *Matplotlib*, *Seaborn*, *SciPy* y *statsmodels*.
 
 > ⚠️ **Aviso:** este curso usa *Pandas* 3. El código escrito para *Pandas* 2 o versiones anteriores puede dar resultados distintos o lanzar errores. Si necesitas repasar *Pandas*, consulta el curso [py311](https://github.com/PythonistaMX/py311).
 
 La primera vez tarda unos minutos porque instala las librerías. Después abre `01_bienvenida_y_reglas_del_curso.ipynb`, elige el kernel **Python 3.12** (`/usr/local/bin/python`) en **Select Kernel** y ejecuta las celdas en orden con `Shift + Enter`.
 
 > 💡 Codespaces se detiene solo tras un rato de inactividad y tus cambios se conservan. Para no gastar tus horas gratuitas, detenlo al terminar: **github.com/codespaces** → `…` → **Stop codespace**.
+
+También puedes abrir el repositorio en *VS Code* y elegir **Reopen in Container**. *Jupyter* corre dentro del contenedor.
 
 ### Ejecución Local (Opcional)
 Si prefieres trabajar en tu máquina:

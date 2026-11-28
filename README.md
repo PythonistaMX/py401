@@ -21,7 +21,7 @@ Este curso asume conocimiento previo de *Python* y nociones básicas de *NumPy* 
 | Curso | Título | Repositorio |
 | :--- | :--- | :--- |
 | Py101 | Introducción a la Programación con Python | [PythonistaMX/py101](https://github.com/PythonistaMX/py101) |
-| Py311 | Fundamentos de Python para Ingeniería y Analítica de Datos | [PythonistaMX/py311](https://github.com/PythonistaMX/py311) |
+| Py301 | Fundamentos de Python para Ingeniería y Analítica de Datos | [PythonistaMX/py301](https://github.com/PythonistaMX/py301) |
 
 ---
 
@@ -147,7 +147,7 @@ El entorno se iniciará automáticamente con:
 * Extensiones de *Python* y *Jupyter* para VS Code
 * Todas las bibliotecas del curso instaladas según las versiones fijadas en `requirements.txt`: *NumPy*, *pandas*, *Matplotlib*, *Seaborn*, *SciPy* y *statsmodels*.
 
-> ⚠️ **Aviso:** este curso usa *Pandas* 3. El código escrito para *Pandas* 2 o versiones anteriores puede dar resultados distintos o lanzar errores. Si necesitas repasar *Pandas*, consulta el curso [py311](https://github.com/PythonistaMX/py311).
+> ⚠️ **Aviso:** este curso usa *Pandas* 3. El código escrito para *Pandas* 2 o versiones anteriores puede dar resultados distintos o lanzar errores. Si necesitas repasar *Pandas*, consulta el curso [py301](https://github.com/PythonistaMX/py301).
 
 La primera vez tarda unos minutos porque instala las librerías. Después abre `01_bienvenida_y_reglas_del_curso.ipynb`, elige el kernel **Python 3.12** (`/usr/local/bin/python`) en **Select Kernel** y ejecuta las celdas en orden con `Shift + Enter`.
 

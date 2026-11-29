@@ -1,6 +1,6 @@
 # Exploratory Data Analysis (EDA) Práctico (Py401)
 
-[![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.15-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Codespaces](https://img.shields.io/badge/GitHub-Codespaces-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://codespaces.new/PythonistaMX/py401)
 [![License](https://img.shields.io/badge/License-CC--BY%204.0-blue.svg?style=for-the-badge)](LICENSE)
 [![pandas](https://img.shields.io/badge/Datos-pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
@@ -143,13 +143,13 @@ Los CSV provienen de [`mwaskom/seaborn-data`](https://github.com/mwaskom/seaborn
 3. Haz clic en **"Create codespace on main"**.
 
 El entorno se iniciará automáticamente con:
-* *Python* 3.12
+* *Python* 3.15
 * Extensiones de *Python* y *Jupyter* para VS Code
 * Todas las bibliotecas del curso instaladas según las versiones fijadas en `requirements.txt`: *NumPy*, *pandas*, *Matplotlib*, *Seaborn*, *SciPy* y *statsmodels*.
 
 > ⚠️ **Aviso:** este curso usa *Pandas* 3. El código escrito para *Pandas* 2 o versiones anteriores puede dar resultados distintos o lanzar errores. Si necesitas repasar *Pandas*, consulta el curso [py301](https://github.com/PythonistaMX/py301).
 
-La primera vez tarda unos minutos porque instala las librerías. Después abre `01_bienvenida_y_reglas_del_curso.ipynb`, elige el kernel **Python 3.12** (`/usr/local/bin/python`) en **Select Kernel** y ejecuta las celdas en orden con `Shift + Enter`.
+La primera vez tarda unos minutos porque instala las librerías. Después abre `01_bienvenida_y_reglas_del_curso.ipynb`, elige el kernel **Python 3.15** (`/usr/local/bin/python`) en **Select Kernel** y ejecuta las celdas en orden con `Shift + Enter`.
 
 > 💡 Codespaces se detiene solo tras un rato de inactividad y tus cambios se conservan. Para no gastar tus horas gratuitas, detenlo al terminar: **github.com/codespaces** → `…` → **Stop codespace**.
 
